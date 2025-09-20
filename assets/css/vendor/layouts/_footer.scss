@@ -1,0 +1,27 @@
+#footer {
+    text-align: center;
+
+    .footer-bg {
+        margin-top: 5rem;
+    }
+
+    img {
+        margin-top: 5rem;
+
+    }
+
+    .footer-final {
+        margin-top: 5rem;
+        display: flex;
+        justify-content: space-evenly;
+        text-align: initial;
+        
+       
+
+        li {
+            list-style: none;
+
+
+        }
+    }
+}

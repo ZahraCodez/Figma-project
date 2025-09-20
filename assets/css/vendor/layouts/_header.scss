@@ -1,0 +1,112 @@
+#header {
+    font-family: iransans;
+
+    .header-link {
+        width: 20%;
+        margin-top: 28px !important;
+        display: flex;
+        margin: 40px;
+
+
+        .header-link-sign {
+            margin-top: -5px;
+            width: 97px;
+            height: 40px;
+            border: 1px solid #C82021;
+            background-color: map-get($colors, 'primary');
+            color: #ffffff;
+            border-radius: 20px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+
+            &:hover {
+                opacity: .7;
+            }
+        }
+
+        .header-link-log {
+            font-size: large;
+            font-weight: 700;
+            margin-inline-end: 2rem;
+            margin-left: 4rem;
+            font-size: 19px;
+
+
+        }
+    }
+
+    .header-nav {
+
+        .menu {
+            list-style: none;
+            gap: 2.5rem;
+            display: flex;
+            justify-content: center;
+            margin-left: 25%;
+            margin-top: -1rem;
+            font-weight: 600;
+            font-size: 18px;
+
+            :hover {
+                transition: 150ms;
+                color: map-get($colors, 'primary');
+                text-shadow: 1px 1px 1px #000000;
+
+
+            }
+
+
+        }
+    }
+
+    .header-logo {
+        margin-top: 2rem;
+        margin-left: 1rem;
+    }
+
+    @media (max-width:768px) {
+        .header-nav {
+            .menu {
+                font-size: 8px;
+                font-weight: 700;
+                margin-right: 9rem;
+                margin-top: -.5rem;
+                gap: .8rem;
+            }
+        }
+
+        .header-logo {
+            width: 15%;
+            margin-left: -.5rem;
+        }
+
+        .header-link {
+            width: 60%;
+            gap: 1rem;
+            margin-left: 18rem;
+            display: flex;
+            flex-direction: column-reverse;
+
+            .header-link-log {
+                font-size: 10px; 
+                position: absolute;
+                top: 8%;
+                right: -3%;
+                
+            }
+
+            .header-link-sign {
+                font-size: 10px;
+                position: absolute;
+                top: 5%;
+                width: 15%;
+                height:25px;
+                margin-left: 3rem;
+            }
+        }
+
+    }
+}

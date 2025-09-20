@@ -1,0 +1,201 @@
+.main {
+	.main-photo {
+		width: 97%;
+		margin-right: 32px;
+	}
+
+	h1 {
+		font-weight: 900;
+		font-size: 60px;
+		margin-top: -38%;
+		color: #ffffff;
+	}
+
+	h3 {
+		font-size: 23px;
+		color: #ffffff;
+		margin-top: 40px;
+	}
+
+	h1,
+	h3 {
+		text-align: center;
+		font-family: iransans;
+
+
+	}
+
+	.main-menu {
+		list-style: none;
+		font-size: 18px;
+		font-weight: 600;
+		color: #ffffff;
+		display: flex;
+		text-align: center;
+		justify-content: center;
+		gap: 2rem;
+		margin-top: 40px;
+
+
+		.main-menu-list {
+			border-bottom: 4px solid #ffffff;
+			margin-top: -1px;
+		}
+
+		:hover {
+			border-bottom: 3px solid #ffffff;
+			transition: 170ms;
+			font-weight: 700;
+
+		}
+
+	}
+
+	.searchform {
+		width: 40%;
+		height: 4rem;
+		margin: auto;
+		display: flex;
+		align-items: center;
+		margin-top: 40px;
+
+
+
+
+		.btn {
+			width: 35px;
+			height: 35px;
+			border-radius: 100px;
+			z-index: 1;
+			position: absolute;
+			right: 10px;
+			background: map-get($colors, 'primary');
+			color: #ffffff;
+			display: flex;
+			justify-content: center;
+			transition: all 2s ease;
+			opacity: 1;
+
+			&:hover {
+				opacity: .7;
+				transform: translateX(4px);
+				transition: all 0.5s ease-in-out;
+			}
+
+		}
+
+		.form-control {
+			border-radius: 30px;
+		}
+
+	}
+
+	//ناقص ...defect
+	.main-three-lines {
+		position: absolute;
+		background-color: red;
+		width: 20px;
+		height: 10px;
+		z-index: 1;
+		display: flex;
+		align-items: center;
+		text-align: center;
+		align-content: center;
+		opacity: 0;
+
+		span {
+			color: red;
+		}
+
+	}
+
+
+}
+
+@media (max-width:768px) {
+	main {
+        position: relative;
+		.main-photo {
+			width: 100%;
+			height: 250px;
+			margin-top: -6rem;
+
+		}
+
+		h1 {
+			font-weight: 900;
+			font-size: 20px !important;
+			position: absolute;
+			right: 25%;
+			top: 60%;
+		}
+
+		.main-text {
+			font-size: 15px !important;
+			position: absolute;
+			top: -35%;
+			right: 14%;
+		}
+
+		h1,
+		h3 {
+			text-align: center;
+			font-family: iransans;
+			
+
+
+		}
+
+		.main-menu {
+			font-size: 15px !important;
+			margin-right: 2rem !important;
+			position: absolute;
+			top: -4%;
+			right: 14%;
+
+
+
+		}
+
+		.searchform {
+			width: 60% !important;
+			height: 50px !important;
+			position: absolute;
+			top: 30%;
+			right: 22%;
+
+			.btn {
+				width: 25px !important;
+				height: 32px !important;
+				margin-right: -.5rem;
+			}
+
+			.form-control {
+				border-radius: 30px;
+				height: 30px;
+				font-size: 10px ;
+
+			}
+
+		}
+
+		//ناقص ...defect
+		.main-three-lines {
+			position: absolute;
+			background-color: red;
+			width: 20px;
+			height: 10px;
+			z-index: 1;
+			display: flex;
+			align-items: center;
+			text-align: center;
+			align-content: center;
+			opacity: 0;
+
+			span {
+				color: red;
+			}
+		}
+
+	}
+}
